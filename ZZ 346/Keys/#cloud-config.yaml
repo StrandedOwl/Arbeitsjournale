@@ -1,0 +1,15 @@
+#cloud-config
+users:
+  - name: ubuntu
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    groups: users, admin
+    home: /home/ubuntu
+    shell: /bin/bash
+    ssh_authorized_keys:
+      - ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDHedsKGuwfvJq5tofG5ZibsTLp8whE9wxTh4EhWZCBcSNbrbD/15KEMTTTziPlb8HMo74z2bX17/vEGi5v60Binkb7T8i6m40X7Fsjwz83yOmcEqRNZZtPhaIZhr2pTjS/HstGAnIcGrGddiHjgH0UMcCssHOTWp5w1xwq0VG4G0ttrd5oyWKDl9CZggBFnqehEIkSRyKorMLDTU2OLZqCrKHPxf7b0NodCcypQPGj2ZFd7LQ7uJtzz4a1prJ8clyupKLvLLTWokeQPbVK7weaetGpElhbQpFUUuqw4TV2jSGeD1gGFs/QjqgNJytEraCDdUnBch1cu2IWZG9J/6ex aws-key
+ssh_pwauth: false
+disable_root: false
+package_update: true
+packages:
+  - curl
+  - wget
