@@ -17,4 +17,3 @@ public class PriceCalculator {
         return result;
     }
 }
-s
