@@ -16,7 +16,15 @@ Leiten Sie aus dieser Beschreibung Testfälle ab. Wir wollen beide Varianten von
 
 * Eine Tabelle mit konkreten Testfällen. Hier verwenden Sie ganz konkrete Eingabe-Werte, um die Testfälle zu erstellen.
 
-  
+
+
+| ID | Bedingung auf Kaufpreis p | Erwarteter Rabatt |
+| -- | ------------------------- | ----------------- |
+| A1 | p < 15000                 | 0 %               |
+| A2 | 15000 ≤ p ≤ 20000         | 5 %               |
+| A3 | 20000 < p < 25000         | 7 %               |
+| A4 | p ≥ 25000                 | 8.5 %             |
+
 ---
 
 ## Übung 2
@@ -31,6 +39,20 @@ Erstellen Sie eine Tabelle mit diesen Testfälle als Markdown und stellen Sie di
 | ID | Beschreibung               | Erwartetes Resultat               |Effektives Resultat               |Status               |Mögliche Ursache               |
 |-----------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|
 |   1     | Programm startet korrekt | Nach dem Aufruf des Programms auf der Konsole öffnet sich ein Fenster.| Programm stürzt ab mit Fehler X00234 | Fehler |Zugriff auf DB-Server evtl. nicht möglich |
+
+---
+
+https://www.sixt.ch/
+
+# Black-Box Tests für sixt.ch
+
+| ID | Beschreibung | Erwartetes Resultat | Effektives Resultat | Status | Moegliche Ursache |
+|---:|---|---|---|---|---|
+| 1 | Fahrzeugsuche: Zürich Flughafen (ZRH), Abholung 10.10. 10:00, Rückgabe 12.10. 10:00, Klasse „Kompakt“ | Trefferliste zeigt nur verfügbare Fahrzeuge am ZRH für den Zeitraum | Liste zeigt auch SUVs, einige Kompaktmodelle fehlen | Fehler | Filter-Logik für Fahrzeugklasse funktioniert nicht korrekt |
+| 2 | Altersregel: Fahrer 20 J., Klasse „Premium“ | System blockt oder zeigt Young-Driver-Aufschlag | Buchung möglich ohne Hinweis auf Altersbeschränkung | Fehler | Altersprüfung im Frontend nicht implementiert |
+| 3 | Preisbildung konsistent: Kompakt, 2 Tage, Extras: Vollkasko (ohne SB), 1 Zusatzfahrer | Endpreis identisch auf Ergebnis-, Detail- und Checkout-Seite | Endpreis steigt beim Checkout um 40 CHF ohne Erklärung | Fehler | Zusatzkosten (z.B. Standortgebühr) erst im Checkout addiert |
+| 4 | Stornierungstarif „Flexi“ vs. „Prepaid“ | Flexi: kostenlos stornierbar, Prepaid: Gebühr | Flexi korrekt, Prepaid-Storno zeigt nur „nicht möglich“ ohne Gebühr-Info | Fehler | Falsche Anzeige der Tarifbedingungen bei Prepaid |
+| 5 | Zusatzfahrer eintragen | Zusatzfahrer kann hinzugefügt werden, Gebühr sichtbar | Zusatzfahrer wird hinzugefügt, Gebühr wird erst bei Abholung angezeigt | Fehler | Zusatzfahrer-Gebühr nicht im Online-Preis eingerechnet |
 
 ---
 
