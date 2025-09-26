@@ -1,29 +1,39 @@
-import { TestBed } from '@angular/core/testing';
-import { RouterTestingModule } from '@angular/router/testing';
-import { AppComponent } from './app.component';
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { By } from '@angular/platform-browser';
 
-describe('AppComponent', () => {
-  beforeEach(() => TestBed.configureTestingModule({
-    imports: [RouterTestingModule],
-    declarations: [AppComponent]
-  }));
+import { StudentListComponent } from '../student-list/student-list.component';
+import { StudentFormComponent } from '../student-form/student-form.component';
+import { StudentService } from '../service/student.service';
 
-  it('should create the app', () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    const app = fixture.componentInstance;
-    expect(app).toBeTruthy();
-  });
+describe('StudentListComponent', () => {
+  let component: StudentListComponent;
+  let fixture: ComponentFixture<StudentListComponent>;
 
-  it(`should have as title 'my-app'`, () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    const app = fixture.componentInstance;
-    expect(app.title).toEqual('my-app');
-  });
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [FormsModule, ReactiveFormsModule],
+      declarations: [StudentListComponent, StudentFormComponent],
+      providers: [StudentService]
+    }).compileComponents();
 
-  it('should render title', () => {
-    const fixture = TestBed.createComponent(AppComponent);
+    fixture = TestBed.createComponent(StudentListComponent);
+    component = fixture.componentInstance;
     fixture.detectChanges();
+  });
+
+  it('soll neuen Studenten zur Liste hinzufügen', () => {
+    const initialLength = component.students.length;
+
+    component.students.push({
+      id: 999,
+      name: 'Ada Lovelace',
+      email: 'ada@tbz.ch'
+    });
+    fixture.detectChanges();
+
+    expect(component.students.length).toBe(initialLength + 1);
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('.content span')?.textContent).toContain('my-app app is running!');
+    expect(compiled.textContent).toContain('Ada Lovelace');
   });
 });
