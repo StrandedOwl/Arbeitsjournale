@@ -267,3 +267,13 @@ Ich habe gelernt, wie wichtig es ist, sich vor der Abgabe nochmals Zeit für ein
 
 **Auffällig**
 Die fristgerechte Abgabe hat gezeigt, dass sich eine saubere Planung über das gesamte Projekt hinweg auszahlt.
+
+---
+
+## Nachweise / Belege
+
+GitLab Repository:  
+https://github.com/Andrin-Heinis/Notizen-und-ToDo
+
+Webseite URL:
+https://notizen-und-todo.netlify.app/
