@@ -272,7 +272,7 @@ Die fristgerechte Abgabe hat gezeigt, dass sich eine saubere Planung über das g
 
 ## Nachweise / Belege
 
-GitLab Repository:  
+GitHub Repository:  
 https://github.com/Andrin-Heinis/Notizen-und-ToDo
 
 Webseite URL:
