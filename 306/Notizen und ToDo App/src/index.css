@@ -1,0 +1,209 @@
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design System - Notes & ToDo App */
+
+@layer base {
+  :root {
+    --c-bg: 40 33% 98%;
+    --c-fg: 220 20% 15%;
+    --c-surface: 0 0% 100%;
+    --c-popover: 0 0% 100%;
+    --c-primary: 220 70% 60%;
+    --c-primary-fg: 0 0% 100%;
+    --c-secondary: 40 30% 94%;
+    --c-secondary-fg: 220 20% 25%;
+    --c-muted: 40 20% 92%;
+    --c-muted-fg: 220 10% 50%;
+    --c-accent: 28 80% 60%;
+    --c-accent-fg: 0 0% 100%;
+    --c-destructive: 0 65% 55%;
+    --c-destructive-fg: 0 0% 100%;
+    --c-border: 220 15% 88%;
+    --c-ring: 152 35% 45%;
+    --c-note-bg: 45 60% 96%;
+    --c-todo-bg: 152 30% 95%;
+    --c-sidebar-bg: 0 0% 98%;
+    --c-sidebar-fg: 240 5.3% 26.1%;
+    --c-sidebar-primary: 240 5.9% 10%;
+    --c-sidebar-primary-fg: 0 0% 98%;
+    --c-sidebar-accent: 240 4.8% 95.9%;
+    --c-sidebar-accent-fg: 240 5.9% 10%;
+    --c-sidebar-border: 220 13% 91%;
+    --c-sidebar-ring: 152 35% 45%;
+    --c-hero-end: 152 20% 96%;
+
+    --background: var(--c-bg);
+    --foreground: var(--c-fg);
+
+    --card: var(--c-surface);
+    --card-foreground: var(--c-fg);
+
+    --popover: var(--c-popover);
+    --popover-foreground: var(--c-fg);
+
+    --primary: var(--c-primary);
+    --primary-foreground: var(--c-primary-fg);
+
+    --secondary: var(--c-secondary);
+    --secondary-foreground: var(--c-secondary-fg);
+
+    --muted: var(--c-muted);
+    --muted-foreground: var(--c-muted-fg);
+
+    --accent: var(--c-accent);
+    --accent-foreground: var(--c-accent-fg);
+
+    --destructive: var(--c-destructive);
+    --destructive-foreground: var(--c-destructive-fg);
+
+    --border: var(--c-border);
+    --input: var(--c-border);
+    --ring: var(--c-ring);
+
+    --radius: 0.75rem;
+
+    --note-bg: var(--c-note-bg);
+    --todo-bg: var(--c-todo-bg);
+    --shadow-soft: 0 4px 24px -4px hsl(var(--foreground) / 0.08);
+    --shadow-card: 0 1px 3px hsl(var(--foreground) / 0.06), 0 8px 24px -8px hsl(var(--foreground) / 0.1);
+    --gradient-hero: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--c-hero-end)) 100%);
+
+    --sidebar-background: var(--c-sidebar-bg);
+    --sidebar-foreground: var(--c-sidebar-fg);
+    --sidebar-primary: var(--c-sidebar-primary);
+    --sidebar-primary-foreground: var(--c-sidebar-primary-fg);
+    --sidebar-accent: var(--c-sidebar-accent);
+    --sidebar-accent-foreground: var(--c-sidebar-accent-fg);
+    --sidebar-border: var(--c-sidebar-border);
+    --sidebar-ring: var(--c-sidebar-ring);
+  }
+
+  .dark {
+    --c-bg: 220 20% 10%;
+    --c-fg: 40 20% 95%;
+    --c-surface: 220 20% 13%;
+    --c-popover: 220 20% 13%;
+    --c-primary: 220 70% 60%;
+    --c-primary-fg: 220 20% 10%;
+    --c-secondary: 220 15% 18%;
+    --c-secondary-fg: 40 20% 90%;
+    --c-muted: 220 15% 20%;
+    --c-muted-fg: 40 10% 60%;
+    --c-accent: 28 70% 55%;
+    --c-accent-fg: 220 20% 10%;
+    --c-destructive: 0 60% 50%;
+    --c-destructive-fg: 0 0% 100%;
+    --c-border: 220 15% 22%;
+    --c-ring: 152 40% 50%;
+    --c-note-bg: 45 30% 15%;
+    --c-todo-bg: 152 20% 15%;
+    --c-sidebar-bg: 220 20% 10%;
+    --c-sidebar-fg: 40 20% 95%;
+    --c-sidebar-primary: 152 40% 50%;
+    --c-sidebar-primary-fg: 220 20% 10%;
+    --c-sidebar-accent: 220 15% 18%;
+    --c-sidebar-accent-fg: 40 20% 95%;
+    --c-sidebar-border: 220 15% 22%;
+    --c-sidebar-ring: 152 40% 50%;
+    --c-hero-end: 220 20% 12%;
+
+    --background: var(--c-bg);
+    --foreground: var(--c-fg);
+
+    --card: var(--c-surface);
+    --card-foreground: var(--c-fg);
+
+    --popover: var(--c-popover);
+    --popover-foreground: var(--c-fg);
+
+    --primary: var(--c-primary);
+    --primary-foreground: var(--c-primary-fg);
+
+    --secondary: var(--c-secondary);
+    --secondary-foreground: var(--c-secondary-fg);
+
+    --muted: var(--c-muted);
+    --muted-foreground: var(--c-muted-fg);
+
+    --accent: var(--c-accent);
+    --accent-foreground: var(--c-accent-fg);
+
+    --destructive: var(--c-destructive);
+    --destructive-foreground: var(--c-destructive-fg);
+
+    --border: var(--c-border);
+    --input: var(--c-border);
+    --ring: var(--c-ring);
+
+    --note-bg: var(--c-note-bg);
+    --todo-bg: var(--c-todo-bg);
+    --shadow-soft: 0 4px 24px -4px hsl(0 0% 0% / 0.3);
+    --shadow-card: 0 1px 3px hsl(0 0% 0% / 0.2), 0 8px 24px -8px hsl(0 0% 0% / 0.3);
+    --gradient-hero: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--c-hero-end)) 100%);
+
+    --sidebar-background: var(--c-sidebar-bg);
+    --sidebar-foreground: var(--c-sidebar-fg);
+    --sidebar-primary: var(--c-sidebar-primary);
+    --sidebar-primary-foreground: var(--c-sidebar-primary-fg);
+    --sidebar-accent: var(--c-sidebar-accent);
+    --sidebar-accent-foreground: var(--c-sidebar-accent-fg);
+    --sidebar-border: var(--c-sidebar-border);
+    --sidebar-ring: var(--c-sidebar-ring);
+  }
+}
+
+
+@layer base {
+  * {
+    @apply border-border;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  *::-webkit-scrollbar {
+    display: none;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .animate-fade-up {
+    animation: fadeUp 0.6s ease-out forwards;
+  }
+
+  .animate-fade-up-delay {
+    animation: fadeUp 0.6s ease-out 0.1s forwards;
+    opacity: 0;
+  }
+
+  .animate-fade-up-delay-2 {
+    animation: fadeUp 0.6s ease-out 0.2s forwards;
+    opacity: 0;
+  }
+
+  .animate-fade-up-delay-3 {
+    animation: fadeUp 0.6s ease-out 0.3s forwards;
+    opacity: 0;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
