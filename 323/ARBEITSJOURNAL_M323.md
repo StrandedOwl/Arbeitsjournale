@@ -37,7 +37,7 @@ Zusätzlich haben wir begonnen, Rekursionen **selbst zu entwickeln**: Zuerst das
 
 **Schwierigkeiten:** Die Türme von Hanoi haben mich eine Weile beschäftigt. Die Logik dahinter zu verstehen war anspruchsvoller als bei den anderen Algorithmen — ich musste den Ablauf mehrfach auf Papier durchgehen, bevor ich ihn programmieren konnte.
 
-![Screenshot: Türme von Hanoi – Output im Terminal](screenshots/rekursion_hanoi_output.png)
+![Screenshot: Türme von Hanoi – Output im Terminal](Arbeitsjournal-imgs/rekursion_hanoi_output.png)
 
 ---
 
@@ -123,7 +123,7 @@ Wir haben das funktionale Sortieren von strukturierten Daten weiter vertieft. Ic
 
 **Notiz:** Das Sortieren mit Streams und Lambdas macht nach etwas Übung tatsächlich Sinn — man schreibt weniger Code und der Ablauf ist klarer ausgedrückt.
 
-![Screenshot: Stream-Sortierung – Code oder Output](screenshots/stream_sortierung_output.png)
+![Screenshot: Stream-Sortierung – Code oder Output](Arbeitsjournal-imgs/stream_sortierung_output.png)
 
 ---
 
@@ -135,11 +135,19 @@ Gleichzeitig wurde die Prüfung (LB2 Teil 1 & 3) für den 12.06. angekündigt.
 
 Ich habe die Aufgabenstellung studiert und mit der Umsetzung begonnen. Das Ziel ist, eigene Lösungen zu entwickeln, die das Gelernte über funktionales Sortieren demonstrieren.
 
-![Screenshot: LB2 – Projekt in der IDE](screenshots/lb2_projekt_ide.png)
+![Screenshot: LB2 – Projekt in der IDE](Arbeitsjournal-imgs/lb2_projekt_ide.png)
 
 ---
 
-## 12.06.2026 – LB2: Abgabe & Prüfung
+## 12.06.2026 – LB2: Projekt korrigiert & Journal aktualisiert
+
+Heute habe ich das LB2-Projekt nochmals durchgeschaut und gezielt korrigiert. Dabei habe ich einige Stellen im Code überarbeitet, die noch nicht sauber funktional umgesetzt waren — zum Beispiel Stellen, wo noch imperative Logik eingeschlichen hatte. Ausserdem habe ich die Struktur des Projekts etwas aufgeräumt und sichergestellt, dass alle Anforderungen aus der Aufgabenstellung abgedeckt sind.
+
+Parallel dazu wurde das Arbeitsjournal bereinigt: fehlende Einträge ergänzt, Formulierungen angepasst und das Dokument insgesamt auf den aktuellen Stand gebracht. Das Journal soll den Lernprozess nachvollziehbar dokumentieren — deshalb war es wichtig, dass es vollständig und kohärent ist vor der Abgabe.
+
+---
+
+## 19.06.2026 – LB2: Abgabe & Prüfung
 
 Der grosse Abgabetag! Heute wurde die LB2-Abgabe (Teil 2) zu Beginn des Unterrichts eingereicht. Danach fand die schriftliche Prüfung **LB2 Teil 3** statt: Funktionales Sortieren ohne Unterlagen, auf Papier, ca. 30 Minuten.
 
@@ -149,4 +157,4 @@ Die Vorbereitung auf die Papierprüfung war intensiv — ohne Unterlagen muss ma
 
 ---
 
-*Letzte Aktualisierung: 12.06.2026*
+*Letzte Aktualisierung: 19.06.2026*
