@@ -108,8 +108,8 @@ Zuerst wurde gefragt, ob das persönliche Dossier/Lernjournal aktuell ist (war e
 ## 22.05.2026 – Funktionales Programmieren: Java-Umsetzungen & Funktionales Sortieren
 
 Die LB2 wurde angekündigt:
-- **Teil 1** (Prüfung am 12.06): Funktionales Sortieren ohne Unterlagen, auf Papier, ca. 30 Min.
-- **Teil 2** (Abgabe am 12.06): Eigene Umsetzung — Funktionales Sortieren von strukturierten Daten
+- **Teil 2** (Abgabe am 19.06): Eigene Umsetzung — Funktionales Sortieren von strukturierten Daten
+- **Teil 3** (Prüfung am 19.06): Funktionales Sortieren ohne Unterlagen, auf Papier, ca. 30 Min.
 
 Heute haben wir erste Aufgaben zur funktionalen Programmierung in Java gelöst sowie eine Einführung ins **funktionale Sortieren** erhalten.
 
@@ -129,9 +129,9 @@ Wir haben das funktionale Sortieren von strukturierten Daten weiter vertieft. Ic
 
 ## 05.06.2026 – LB2 Teil 2: Start der Abgabeaufgabe
 
-Heute haben wir offiziell mit der LB2-Abgabeaufgabe begonnen: **Funktionales Sortieren von strukturierten Daten**. Abgabe: 12.06.2026 am Ende des Unterrichts.
+Heute haben wir offiziell mit der LB2-Abgabeaufgabe begonnen: **Funktionales Sortieren von strukturierten Daten**. Abgabe: 19.06.2026 am Ende des Unterrichts.
 
-Gleichzeitig wurde die Prüfung (LB2 Teil 1 & 3) für den 12.06. angekündigt.
+Gleichzeitig wurde die Prüfung (LB2 Teil 3) für den 19.06. angekündigt.
 
 Ich habe die Aufgabenstellung studiert und mit der Umsetzung begonnen. Das Ziel ist, eigene Lösungen zu entwickeln, die das Gelernte über funktionales Sortieren demonstrieren.
 
