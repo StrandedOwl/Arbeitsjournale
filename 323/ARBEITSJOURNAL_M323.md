@@ -10,8 +10,8 @@
 
 Heute haben wir das Modul 323 offiziell gestartet. Zuerst wurden uns die Leistungsbeurteilungen erklärt:
 - **LB1 (25%):** Prüfung Rekursion (Theorie & Praxis)
-- **LB2 (25%):** Prüfung Funktionales Sortieren (Theorie & Praxis)
-- **LB4 (25%):** Persönliches Dossier / Lernjournal
+- **LB2 (50%):** Prüfung Funktionales Sortieren (Theorie & Praxis)
+- **LB3 (25%):** Persönliches Dossier / Lernjournal
 
 Dann ging es direkt los mit dem Thema **Rekursion**. Ich habe die Einleitung durchgearbeitet, mir ein Einführungsvideo angeschaut und den Wikipedia-Artikel gelesen. Die grafische Darstellung hat mir geholfen, ein erstes Gefühl dafür zu bekommen, was Rekursion überhaupt ist.
 
@@ -108,8 +108,8 @@ Zuerst wurde gefragt, ob das persönliche Dossier/Lernjournal aktuell ist (war e
 ## 22.05.2026 – Funktionales Programmieren: Java-Umsetzungen & Funktionales Sortieren
 
 Die LB2 wurde angekündigt:
-- **Teil 2** (Abgabe am 19.06): Eigene Umsetzung — Funktionales Sortieren von strukturierten Daten
-- **Teil 3** (Prüfung am 19.06): Funktionales Sortieren ohne Unterlagen, auf Papier, ca. 30 Min.
+- **Teil 1** (Theorie-Prüfung am 12.06): Funktionales Sortieren ohne Unterlagen, auf Papier, ca. 30 Min.
+- **Teil 2** (Praxis-Abgabe am 19.06): Eigene Umsetzung — Funktionales Sortieren von strukturierten Daten
 
 Heute haben wir erste Aufgaben zur funktionalen Programmierung in Java gelöst sowie eine Einführung ins **funktionale Sortieren** erhalten.
 
@@ -131,7 +131,7 @@ Wir haben das funktionale Sortieren von strukturierten Daten weiter vertieft. Ic
 
 Heute haben wir offiziell mit der LB2-Abgabeaufgabe begonnen: **Funktionales Sortieren von strukturierten Daten**. Abgabe: 19.06.2026 am Ende des Unterrichts.
 
-Gleichzeitig wurde die Prüfung (LB2 Teil 3) für den 19.06. angekündigt.
+Gleichzeitig wurde die Theorie-Prüfung (LB2 Teil 1) für den 12.06. angekündigt.
 
 Ich habe die Aufgabenstellung studiert und mit der Umsetzung begonnen. Das Ziel ist, eigene Lösungen zu entwickeln, die das Gelernte über funktionales Sortieren demonstrieren.
 
@@ -139,22 +139,56 @@ Ich habe die Aufgabenstellung studiert und mit der Umsetzung begonnen. Das Ziel 
 
 ---
 
-## 12.06.2026 – LB2: Projekt korrigiert & Journal aktualisiert
+## 12.06.2026 – LB2: Theorie-Prüfung & Weiterarbeit an der Abgabe
 
-Heute habe ich das LB2-Projekt nochmals durchgeschaut und gezielt korrigiert. Dabei habe ich einige Stellen im Code überarbeitet, die noch nicht sauber funktional umgesetzt waren — zum Beispiel Stellen, wo noch imperative Logik eingeschlichen hatte. Ausserdem habe ich die Struktur des Projekts etwas aufgeräumt und sichergestellt, dass alle Anforderungen aus der Aufgabenstellung abgedeckt sind.
+Heute fand **LB2 Teil 1** statt: Funktionales Sortieren als schriftliche Prüfung, ohne Unterlagen, auf Papier, ca. 30 Minuten. Das Thema war das funktionale Sortieren mit Java — Lernziel 5 aus dem Modul.
 
-Parallel dazu wurde das Arbeitsjournal bereinigt: fehlende Einträge ergänzt, Formulierungen angepasst und das Dokument insgesamt auf den aktuellen Stand gebracht. Das Journal soll den Lernprozess nachvollziehbar dokumentieren — deshalb war es wichtig, dass es vollständig und kohärent ist vor der Abgabe.
+Da ich mich nicht auf die Prüfung vorbereitet habe, habe ich dementsprechend eine schlechte Note bekommen. Ich habe eine 2 erwartet, aber es ist eine **3.8** rausgekommen, und ich bin positiv überrascht.
 
----
+Den Rest der Lektion habe ich weiter an der **LB2-Abgabe (Teil 2)** gearbeitet: Eigene Umsetzung zum Thema Funktionales Sortieren von strukturierten Daten. Abgabetermin ist 19.06.2026 am Anfang des Unterrichts.
 
-## 19.06.2026 – LB2: Abgabe & Prüfung
-
-Der grosse Abgabetag! Heute wurde die LB2-Abgabe (Teil 2) zu Beginn des Unterrichts eingereicht. Danach fand die schriftliche Prüfung **LB2 Teil 3** statt: Funktionales Sortieren ohne Unterlagen, auf Papier, ca. 30 Minuten.
-
-Die Vorbereitung auf die Papierprüfung war intensiv — ohne Unterlagen muss man die Syntax und die Konzepte wirklich auswendig kennen. Das war herausfordernd, aber machbar.
-
-**Reflexion zum Modul:** Das Modul 323 hat mir einen ganz anderen Blick aufs Programmieren gegeben. Rekursion und Backtracking haben meinen Problemlösungsansatz erweitert, und das funktionale Paradigma zeigt, wie elegant Code sein kann, wenn man auf Seiteneffekte verzichtet und mit unveränderlichen Daten arbeitet. Die grössten Hürden waren die Umgewöhnung des Denkens — weg vom "wie" hin zum "was" — und die Prüfungsvorbereitung ohne Unterlagen.
+**Fazit:** Auch ohne gezielte Vorbereitung hat das Gelernte aus den letzten Wochen offenbar mehr gesessen als gedacht. Das zeigt mir, dass der praktische Umgang mit dem Stoff im Unterricht und bei der Abgabeaufgabe viel gebracht hat — auch wenn ich beim nächsten Mal lieber auf Nummer sicher gehen würde.
 
 ---
 
-*Letzte Aktualisierung: 19.06.2026*
+## 19.06.2026 – LB2: Abgabe & Einstieg Java Functional Interface
+
+Der Abgabetag! Die **LB2-Abgabe (Teil 2)** wurde heute zu Beginn des Unterrichts eingereicht: eigene Umsetzung des funktionalen Sortierens von strukturierten Daten.
+
+Danach haben wir direkt mit dem nächsten Thema weitergemacht: **Java Functional Interfaces**. Inhalte:
+- Warming Up mit bekannten Beispielen
+- Zu implementierende Methoden des Functional Interfaces
+- Arten von Lambda Expressions
+
+Das Thema schliesst gut an das funktionale Sortieren an — viele Konzepte wie `Comparator` sind ja selbst Functional Interfaces. Die formale Betrachtung, was ein Functional Interface überhaupt ist und welche eingebauten es gibt, war interessant.
+
+---
+
+## 26.06.2026 – LB2 Rückmeldung, LB3 & Java Functional Interface
+
+Heute gab es die **Rückmeldung zur LB2**.
+
+Ausserdem wurde **LB3** angekündigt: das persönliche Dossier/Lernjournal ist als Abgabe fällig — also dieses Dokument hier. Der Abgabetermin wurde bekanntgegeben, was ein klarer Reminder war, alles sauber zu dokumentieren.
+
+Im Unterricht haben wir die **Java Functional Interfaces** weiter vertieft:
+- Java Functional Interfaces (Theorie)
+- Warming Up mit bekannten Beispielen
+- Zu implementierende Methoden des Functional Interfaces
+- Arten von Lambda Expressions
+- Praktische Aufgaben zu Java Functional Interfaces (Aufgabenblatt 17.2)
+
+**Fazit:** Functional Interfaces sind ein zentrales Konzept für funktionales Programmieren in Java. `Function`, `Predicate`, `Consumer`, `Supplier` — es gibt für jeden Anwendungsfall den passenden Typ.
+
+---
+
+## Fazit zum Modul
+
+Das Modul 323 hat mir einen neuen Blick auf das Programmieren gegeben. Ich bin mit Rekursion gestartet — einem Konzept, das ich zunächst schwer greifen konnte — und habe mich von dort über Backtracking bis hin zum funktionalen Programmieren mit Java vorgearbeitet.
+
+Am meisten mitgenommen habe ich das funktionale Paradigma: die Idee, Code nicht als Abfolge von Schritten zu schreiben, sondern als Beschreibung von Transformationen. Lambdas, Streams, Functional Interfaces — das sind Werkzeuge, die ich jetzt in eigenen Projekten einsetzen will.
+
+Die Lernkurve war manchmal steil, aber rückblickend hat der Unterricht gut aufgebaut. Auch die Momente, wo ich weniger vorbereitet war (wie bei der LB2-Theorie-Prüfung), haben gezeigt, dass das praktische Arbeiten mit dem Stoff mehr bringt als reines Auswendiglernen.
+
+---
+
+*Letzte Aktualisierung: 26.06.2026*
