@@ -8,8 +8,9 @@
 ## 1. Applikation starten
 
 ```bash
-cd lb2-applikation/docker
-docker compose -f compose.node.yaml up
+# Ausführen aus dem Root-Verzeichnis:
+cd LB2/Phase_1_Andrin
+docker compose -f docker/compose.node.yaml up --build
 ```
 
 Die App ist danach unter **http://localhost** erreichbar.
