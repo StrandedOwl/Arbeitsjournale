@@ -1,0 +1,34 @@
+Bringing machine 'gluster-client' up with 'virtualbox' provider...
+==> gluster-client: Importing base box 'ubuntu/bionic64'...
+[KProgress: 90%[K==> gluster-client: Matching MAC address for NAT networking...
+==> gluster-client: Checking if box 'ubuntu/bionic64' version '20230607.0.5' is up to date...
+==> gluster-client: Setting the name of the VM: GlusterFS_inkl_Vagrantfile2_gluster-client_1789726364095_4884
+==> gluster-client: Fixed port collision for 22 => 2222. Now on port 2201.
+==> gluster-client: Clearing any previously set network interfaces...
+==> gluster-client: Preparing network interfaces based on configuration...
+    gluster-client: Adapter 1: nat
+    gluster-client: Adapter 2: hostonly
+==> gluster-client: Forwarding ports...
+    gluster-client: 22 (guest) => 2201 (host) (adapter 1)
+==> gluster-client: Running 'pre-boot' VM customizations...
+==> gluster-client: Booting VM...
+==> gluster-client: Waiting for machine to boot. This may take a few minutes...
+    gluster-client: SSH address: 127.0.0.1:2201
+    gluster-client: SSH username: vagrant
+    gluster-client: SSH auth method: private key
+Timed out while waiting for the machine to boot. This means that
+Vagrant was unable to communicate with the guest machine within
+the configured ("config.vm.boot_timeout" value) time period.
+
+If you look above, you should be able to see the error(s) that
+Vagrant had when attempting to connect to the machine. These errors
+are usually good hints as to what may be wrong.
+
+If you're using a custom box, make sure that networking is properly
+working and you're able to connect to the machine. It is a common
+problem that networking isn't setup properly in these boxes.
+Verify that authentication configurations are also setup properly,
+as well.
+
+If the box appears to be booting properly, you may want to increase
+the timeout ("config.vm.boot_timeout") value.
