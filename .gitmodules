@@ -1,0 +1,9 @@
+[submodule "450/m450-lb2-tdd"]
+	path = 450/m450-lb2-tdd
+	url = https://gitlab.com/StrandedOwl1/m450-lb2-tdd.git
+[submodule "324/multimodule-maven"]
+	path = 324/multimodule-maven
+	url = https://github.com/StrandedOwl/multimodule-maven.git
+[submodule "324/MathLib"]
+	path = 324/MathLib
+	url = https://github.com/StrandedOwl/MathLib.git
