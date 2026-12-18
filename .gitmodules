@@ -7,3 +7,6 @@
 [submodule "324/MathLib"]
 	path = 324/MathLib
 	url = https://github.com/StrandedOwl/MathLib.git
+[submodule "324/15_1_basketball"]
+	path = 324/15_1_basketball
+	url = https://github.com/StrandedOwl/324_15_1_basketball.git
